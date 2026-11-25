@@ -1,5 +1,6 @@
 <html>
 <body>
-<h2>Hello World!</h2>
+  <h1>Application Web CI - Version 1</h1>
+  <p>Deploiement initial Maven + Tomcat</p>
 </body>
 </html>
