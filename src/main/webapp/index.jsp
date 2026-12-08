@@ -5,6 +5,6 @@
     <title>TP CI/CD</title>
 </head>
 <body>
-    <h1>Application Web CI - Version 1</h1>
+    <h1>Application Web CI - Version 2</h1>
 </body>
 </html>
